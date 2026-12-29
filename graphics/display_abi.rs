@@ -43,6 +43,8 @@ pub const GPU_SUBMIT: u64 = ioctl(1, 0x17, GPU_SUBMIT_SIZE);
 pub const GPU_RESULT: u64 = ioctl(2, 0x18, GPU_RESULT_SIZE);
 pub const GPU_TOPOLOGY_SIZE: usize = 8 + GPU_MAX_OUTPUTS * GPU_ENTRY_SIZE;
 pub const GPU_TOPOLOGY: u64 = ioctl(2, 0x19, GPU_TOPOLOGY_SIZE);
+pub const GPU_IMPORT_DMABUF_SIZE: usize = 48;
+pub const GPU_IMPORT_DMABUF: u64 = ioctl(3, 0x1a, GPU_IMPORT_DMABUF_SIZE);
 pub const GPU_HOST_MODE: u32 = u32::MAX;
 pub const OUTPUT_CONNECTED: u32 = 1;
 pub const OUTPUT_ENABLED: u32 = 2;
@@ -60,6 +62,7 @@ pub const CAP_CONSOLE: u32 = 2;
 pub const CAP_VIRGL: u32 = 4;
 pub const CAP_FAILED: u32 = 8;
 pub const CAP_ASYNC: u32 = 16;
+pub const CAP_DMABUF: u32 = 32;
 pub const PCI_ABSENT: u32 = u32::MAX;
 pub const COMMIT_TEST_ONLY: u32 = 1;
 

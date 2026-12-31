@@ -104,13 +104,13 @@ mod tests {
     #[test]
     fn tsc_mult_accuracy_across_frequencies() {
         for hz in [
-            10_000_000u64,    // 10 MHz
-            100_000_000,      // 100 MHz
-            1_000_000_000,    // 1 GHz
-            2_000_000_000,    // 2 GHz
-            2_496_123_456,    // non-round 2.496 GHz
-            3_600_000_000,    // 3.6 GHz
-            5_000_000_000,    // 5 GHz
+            10_000_000u64, // 10 MHz
+            100_000_000,   // 100 MHz
+            1_000_000_000, // 1 GHz
+            2_000_000_000, // 2 GHz
+            2_496_123_456, // non-round 2.496 GHz
+            3_600_000_000, // 3.6 GHz
+            5_000_000_000, // 5 GHz
         ] {
             let (mult, shift) = compute_tsc_mult(hz);
             assert!(mult > 0);
